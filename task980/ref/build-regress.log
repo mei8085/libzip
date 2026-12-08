@@ -1,0 +1,87 @@
+[ 26%] Built target man
+[ 26%] Building C object regress/CMakeFiles/files_differ.dir/programs/files_differ.c.o
+[ 26%] Linking C executable files_differ
+[ 26%] Built target files_differ
+[ 26%] Built target testinput
+[ 27%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_dirent.c.o
+[ 27%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_open.c.o
+[ 56%] Built target zip
+[ 56%] Building C object regress/CMakeFiles/exact_read_integrity.dir/programs/exact_read_integrity.c.o
+[ 58%] Building C object regress/CMakeFiles/fopen_unchanged.dir/programs/fopen_unchanged.c.o
+[ 58%] Linking C executable ziptool
+[ 58%] Building C object regress/CMakeFiles/crypto_clear.dir/programs/crypto_clear.c.o
+[ 58%] Building C object regress/CMakeFiles/add_from_filep.dir/programs/add_from_filep.c.o
+[ 58%] Linking C executable zipcmp
+[ 58%] Building C object regress/CMakeFiles/filep_error.dir/programs/filep_error.c.o
+[ 58%] Linking C executable zipmerge
+[ 60%] Building C object regress/CMakeFiles/can_clone_file.dir/programs/can_clone_file.c.o
+[ 60%] Building C object regress/CMakeFiles/fseek.dir/programs/fseek.c.o
+[ 60%] Linking C executable fopen_unchanged
+[ 61%] Built target zipcmp
+[ 61%] Linking C executable filep_error
+[ 61%] Linking C executable add_from_filep
+[ 61%] Linking C executable fseek
+[ 61%] Built target ziptool
+[ 61%] Built target zipmerge
+[ 61%] Building C object regress/CMakeFiles/crypto_clear.dir/__/lib/zip_crypto.c.o
+[ 61%] Linking C executable can_clone_file
+[ 61%] Building C object regress/CMakeFiles/source_seek.dir/programs/source_seek.c.o
+[ 61%] Built target fopen_unchanged
+[ 63%] Building C object regress/CMakeFiles/fread.dir/programs/fread.c.o
+[ 63%] Building C object regress/CMakeFiles/tryopen.dir/programs/tryopen.c.o
+[ 63%] Linking C executable crypto_clear
+[ 63%] Built target filep_error
+[ 63%] Building C object regress/CMakeFiles/hole.dir/programs/hole.c.o
+[ 63%] Built target add_from_filep
+[ 63%] Built target fseek
+[ 63%] Built target can_clone_file
+[ 63%] Building C object regress/CMakeFiles/hole.dir/programs/source_hole.c.o
+[ 64%] Linking C executable exact_read_integrity
+[ 64%] Building C object regress/CMakeFiles/ziptool_regress.dir/programs/ziptool_regress.c.o
+[ 64%] Linking C executable zip_read_file_fuzzer
+[ 64%] Linking C executable tryopen
+[ 64%] Built target crypto_clear
+[ 64%] Linking C executable source_seek
+[ 66%] Linking C executable zip_read_fuzzer
+[ 66%] Building C object regress/CMakeFiles/ziptool_regress.dir/programs/source_hole.c.o
+[ 66%] Built target exact_read_integrity
+[ 66%] Built target zip_read_file_fuzzer
+[ 66%] Linking C executable fread
+[ 66%] Built target tryopen
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c: In function ‘get_stdin_commands’:
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c:103:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  103 |     fgets(stdin_line, sizeof(stdin_line), stdin);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 66%] Linking C executable zip_read_metadata_fuzzer
+[ 67%] Linking C executable zip_write_encrypt_aes256_file_fuzzer
+[ 67%] Built target source_seek
+[ 67%] Linking C executable zip_write_encrypt_pkware_file_fuzzer
+[ 67%] Linking C executable zip_write_roundtrip_fuzzer
+[ 67%] Built target zip_read_fuzzer
+[ 67%] Linking C executable add-compressed-data
+[ 67%] Built target fread
+[ 67%] Linking C executable autoclose-archive
+[ 67%] Built target zip_write_encrypt_pkware_file_fuzzer
+[ 67%] Built target zip_read_metadata_fuzzer
+[ 67%] Built target zip_write_encrypt_aes256_file_fuzzer
+[ 67%] Built target zip_write_roundtrip_fuzzer
+[ 67%] Linking C executable in-memory
+[ 69%] Linking C shared library libzip_nonrandom.so
+[ 70%] Linking C executable open-crx
+[ 70%] Built target add-compressed-data
+[ 72%] Linking C executable hole
+[ 72%] Built target autoclose-archive
+[ 72%] Built target in-memory
+[ 72%] Built target open-crx
+[ 72%] Built target hole
+[ 98%] Built target zip_nonrandom
+[ 98%] Building C object regress/CMakeFiles/ziptool_regress_nonrandom.dir/programs/ziptool_regress.c.o
+[ 98%] Building C object regress/CMakeFiles/ziptool_regress_nonrandom.dir/programs/source_hole.c.o
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c: In function ‘get_stdin_commands’:
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c:103:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  103 |     fgets(stdin_line, sizeof(stdin_line), stdin);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 98%] Linking C executable ziptool_regress
+[ 98%] Built target ziptool_regress
+[100%] Linking C executable ziptool_regress_nonrandom
+[100%] Built target ziptool_regress_nonrandom

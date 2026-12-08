@@ -1,0 +1,474 @@
+[  0%] Generating zip_err_str.c
+[  0%] Generating zip_err_str.c
+[  0%] Building C object regress/CMakeFiles/files_differ.dir/programs/files_differ.c.o
+[  0%] Preparing libzip.3
+[  0%] Preparing ZIP_SOURCE_GET_ARGS.3
+[  0%] Preparing zip.5
+[  0%] Preparing zip_close.3
+[  0%] Preparing zip_add.3
+[  1%] Preparing zip_add_dir.3
+[  1%] Preparing zip_compression_method_supported.3
+[  1%] Preparing zip_delete.3
+[  1%] Preparing zip_dir_add.3
+[  3%] Preparing zip_encryption_method_supported.3
+[  3%] Building C object lib/CMakeFiles/zip_nonrandom.dir/siphash.c.o
+[  3%] Preparing zip_discard.3
+[  3%] Preparing zip_error_code_system.3
+[  3%] Preparing zip_error_clear.3
+[  3%] Preparing zip_error.5
+[  4%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_add.c.o
+[  4%] Preparing zip_error_code_zip.3
+[  4%] Building C object lib/CMakeFiles/zip.dir/siphash.c.o
+[  4%] Linking C executable files_differ
+[  4%] Building C object lib/CMakeFiles/zip.dir/zip_add.c.o
+[  4%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_add_dir.c.o
+[  4%] Building C object lib/CMakeFiles/zip.dir/zip_add_dir.c.o
+[  4%] Building C object lib/CMakeFiles/zip.dir/zip_add_entry.c.o
+[  4%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_add_entry.c.o
+[  4%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_algorithm_deflate.c.o
+[  4%] Preparing zip_error_fini.3
+[  4%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_buffer.c.o
+[  4%] Preparing zip_error_get.3
+[  4%] Built target files_differ
+[  6%] Preparing zip_error_get_sys_type.3
+[  6%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_close.c.o
+[  7%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_crypto.c.o
+[  7%] Preparing zip_error_set.3
+[  7%] Preparing zip_error_init.3
+[  7%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_delete.c.o
+[  7%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_dir_add.c.o
+[  7%] Preparing zip_error_set_from_source.3
+[  7%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_dirent.c.o
+[  7%] Preparing zip_error_strerror.3
+[  7%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_discard.c.o
+[  9%] Building C object lib/CMakeFiles/zip.dir/zip_algorithm_deflate.c.o
+[  7%] Built target testinput
+[  9%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_entry.c.o
+[  9%] Building C object lib/CMakeFiles/zip.dir/zip_buffer.c.o
+[  9%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error.c.o
+[  9%] Preparing zip_error_system_type.3
+[ 10%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error_clear.c.o
+[ 10%] Building C object lib/CMakeFiles/zip.dir/zip_close.c.o
+[ 10%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error_get.c.o
+[ 12%] Preparing zip_error_to_data.3
+[ 12%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error_get_sys_type.c.o
+[ 12%] Preparing zip_error_to_str.3
+[ 12%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error_strerror.c.o
+[ 12%] Building C object lib/CMakeFiles/zip.dir/zip_crypto.c.o
+[ 12%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_error_to_str.c.o
+[ 12%] Preparing zip_errors.3
+[ 12%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_extra_field.c.o
+[ 12%] Preparing zip_fclose.3
+[ 13%] Preparing zip_fdopen.3
+[ 13%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_extra_field_api.c.o
+[ 13%] Building C object lib/CMakeFiles/zip.dir/zip_delete.c.o
+[ 13%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fclose.c.o
+[ 13%] Building C object lib/CMakeFiles/zip.dir/zip_dir_add.c.o
+[ 13%] Preparing zip_file.5
+[ 13%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fdopen.c.o
+[ 13%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_add.c.o
+[ 13%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_error_clear.c.o
+[ 13%] Preparing zip_file_add.3
+[ 15%] Building C object lib/CMakeFiles/zip.dir/zip_dirent.c.o
+[ 15%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_error_get.c.o
+[ 15%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_get_comment.c.o
+[ 16%] Preparing zip_file_attributes_init.3
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_get_external_attributes.c.o
+[ 18%] Preparing zip_file_extra_field_delete.3
+[ 18%] Building C object lib/CMakeFiles/zip.dir/zip_discard.c.o
+[ 18%] Building C object lib/CMakeFiles/zip.dir/zip_entry.c.o
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_get_offset.c.o
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_rename.c.o
+[ 18%] Preparing zip_file_extra_field_get.3
+[ 18%] Building C object lib/CMakeFiles/zip.dir/zip_error.c.o
+[ 18%] Preparing zip_file_extra_field_set.3
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_set_comment.c.o
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_set_encryption.c.o
+[ 18%] Preparing zip_file_extra_fields_count.3
+[ 18%] Preparing zip_file_get_comment.3
+[ 18%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_replace.c.o
+[ 19%] Preparing zip_file_get_error.3
+[ 19%] Preparing zip_file_get_external_attributes.3
+[ 19%] Building C object lib/CMakeFiles/zip.dir/zip_error_clear.c.o
+[ 19%] Preparing zip_file_rename.3
+[ 21%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_set_external_attributes.c.o
+[ 21%] Building C object lib/CMakeFiles/zip.dir/zip_error_get.c.o
+[ 21%] Preparing zip_file_set_comment.3
+[ 21%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_set_mtime.c.o
+[ 21%] Preparing zip_file_set_encryption.3
+[ 21%] Preparing zip_file_set_mtime.3
+[ 21%] Building C object lib/CMakeFiles/zip.dir/zip_error_get_sys_type.c.o
+[ 21%] Preparing zip_file_set_external_attributes.3
+[ 22%] Building C object lib/CMakeFiles/zip.dir/zip_error_strerror.c.o
+[ 24%] Preparing zip_file_strerror.3
+[ 24%] Preparing zip_fopen.3
+[ 24%] Building C object lib/CMakeFiles/zip.dir/zip_error_to_str.c.o
+[ 24%] Building C object lib/CMakeFiles/zip.dir/zip_extra_field.c.o
+[ 24%] Building C object lib/CMakeFiles/zip.dir/zip_extra_field_api.c.o
+[ 24%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_file_strerror.c.o
+[ 24%] Preparing zip_fopen_encrypted.3
+[ 24%] Building C object lib/CMakeFiles/zip.dir/zip_fclose.c.o
+[ 24%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fopen.c.o
+[ 24%] Preparing zip_fread.3
+[ 24%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fopen_encrypted.c.o
+[ 24%] Preparing zip_fseek.3
+[ 24%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fopen_index.c.o
+[ 24%] Building C object lib/CMakeFiles/zip.dir/zip_fdopen.c.o
+[ 24%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fopen_index_encrypted.c.o
+[ 25%] Building C object lib/CMakeFiles/zip.dir/zip_file_add.c.o
+[ 25%] Preparing zip_ftell.3
+[ 25%] Preparing zip_get_archive_flag.3
+[ 27%] Preparing zip_get_archive_comment.3
+[ 27%] Building C object lib/CMakeFiles/zip.dir/zip_file_error_clear.c.o
+[ 28%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fread.c.o
+[ 28%] Preparing zip_get_error.3
+[ 28%] Preparing zip_get_file_comment.3
+[ 28%] Preparing zip_get_name.3
+[ 28%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_fseek.c.o
+[ 28%] Building C object lib/CMakeFiles/zip.dir/zip_file_error_get.c.o
+[ 28%] Building C object lib/CMakeFiles/zip.dir/zip_file_get_comment.c.o
+[ 28%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_ftell.c.o
+[ 28%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_archive_comment.c.o
+[ 28%] Building C object lib/CMakeFiles/zip.dir/zip_file_get_external_attributes.c.o
+[ 28%] Building C object lib/CMakeFiles/zip.dir/zip_file_get_offset.c.o
+[ 28%] Preparing zip_get_num_entries.3
+[ 28%] Building C object lib/CMakeFiles/zip.dir/zip_file_rename.c.o
+[ 28%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_archive_flag.c.o
+[ 28%] Preparing zip_get_num_files.3
+[ 30%] Preparing zip_libzip_version.3
+[ 30%] Preparing zip_name_locate.3
+[ 30%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_encryption_implementation.c.o
+[ 31%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_file_comment.c.o
+[ 31%] Preparing zip_open.3
+[ 33%] Building C object lib/CMakeFiles/zip.dir/zip_file_replace.c.o
+[ 33%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_name.c.o
+[ 33%] Preparing zip_register_progress_callback_with_state.3
+[ 33%] Preparing zip_register_progress_callback.3
+[ 33%] Preparing zip_register_cancel_callback_with_state.3
+[ 33%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_num_entries.c.o
+[ 34%] Preparing zip_rename.3
+[ 34%] Preparing zip_set_archive_comment.3
+[ 34%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_get_num_files.c.o
+[ 34%] Preparing zip_set_archive_flag.3
+[ 34%] Building C object lib/CMakeFiles/zip.dir/zip_file_set_encryption.c.o
+[ 34%] Preparing zip_set_file_comment.3
+[ 34%] Preparing zip_set_default_password.3
+[ 34%] Preparing zip_set_file_compression.3
+[ 34%] Building C object lib/CMakeFiles/zip.dir/zip_file_set_comment.c.o
+[ 34%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_hash.c.o
+[ 34%] Building C object lib/CMakeFiles/zip.dir/zip_file_set_external_attributes.c.o
+[ 34%] Preparing zip_source.5
+[ 34%] Building C object lib/CMakeFiles/zip.dir/zip_file_strerror.c.o
+[ 34%] Building C object lib/CMakeFiles/zip.dir/zip_file_set_mtime.c.o
+[ 36%] Preparing zip_source_at_eof.3
+[ 36%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_libzip_version.c.o
+[ 36%] Preparing zip_source_begin_write.3
+[ 36%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_io_util.c.o
+[ 36%] Preparing zip_source_buffer.3
+[ 37%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_memdup.c.o
+[ 37%] Preparing zip_source_buffer_fragment.3
+[ 39%] Building C object lib/CMakeFiles/zip.dir/zip_fopen.c.o
+[ 39%] Preparing zip_source_close.3
+[ 39%] Building C object lib/CMakeFiles/zip.dir/zip_fopen_encrypted.c.o
+[ 39%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_name_locate.c.o
+[ 40%] Preparing zip_source_error.3
+[ 40%] Preparing zip_source_commit_write.3
+[ 40%] Preparing zip_source_file.3
+[ 40%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_new.c.o
+[ 40%] Preparing zip_source_filep.3
+[ 40%] Building C object lib/CMakeFiles/zip.dir/zip_fopen_index.c.o
+[ 40%] Preparing zip_source_free.3
+[ 40%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_open.c.o
+[ 40%] Preparing zip_source_function.3
+[ 40%] Building C object lib/CMakeFiles/zip.dir/zip_fopen_index_encrypted.c.o
+[ 40%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_pkware.c.o
+[ 40%] Preparing zip_source_is_deleted.3
+[ 40%] Preparing zip_source_layered.3
+[ 40%] Preparing zip_source_is_seekable.3
+[ 40%] Building C object lib/CMakeFiles/zip.dir/zip_fread.c.o
+[ 42%] Preparing zip_source_keep.3
+[ 42%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_progress.c.o
+[ 43%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_realloc.c.o
+[ 43%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_rename.c.o
+[ 43%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_archive_comment.c.o
+[ 43%] Preparing zip_source_make_command_bitmap.3
+[ 43%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_replace.c.o
+[ 43%] Building C object lib/CMakeFiles/zip.dir/zip_fseek.c.o
+[ 43%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_archive_flag.c.o
+[ 45%] Building C object lib/CMakeFiles/zip.dir/zip_get_archive_comment.c.o
+[ 45%] Building C object lib/CMakeFiles/zip.dir/zip_ftell.c.o
+[ 45%] Preparing zip_source_open.3
+[ 45%] Preparing zip_source_pass_to_lower_layer.3
+[ 45%] Building C object lib/CMakeFiles/zip.dir/zip_get_archive_flag.c.o
+[ 45%] Preparing zip_source_read.3
+[ 45%] Building C object lib/CMakeFiles/zip.dir/zip_get_encryption_implementation.c.o
+[ 46%] Preparing zip_source_rollback_write.3
+[ 46%] Preparing zip_source_seek.3
+[ 46%] Building C object lib/CMakeFiles/zip.dir/zip_get_file_comment.c.o
+[ 46%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_default_password.c.o
+[ 46%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_file_comment.c.o
+[ 46%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_name.c.o
+[ 48%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_set_file_compression.c.o
+[ 48%] Building C object lib/CMakeFiles/zip.dir/zip_get_name.c.o
+[ 48%] Preparing zip_source_seek_compute_offset.3
+[ 48%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_accept_empty.c.o
+[ 48%] Preparing zip_source_seek_write.3
+[ 48%] Building C object lib/CMakeFiles/zip.dir/zip_get_num_entries.c.o
+[ 48%] Preparing zip_source_stat.3
+[ 48%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_at_eof.c.o
+[ 48%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_begin_write.c.o
+[ 48%] Building C object lib/CMakeFiles/zip.dir/zip_hash.c.o
+[ 48%] Preparing zip_source_tell.3
+[ 50%] Preparing zip_source_tell_write.3
+[ 50%] Building C object lib/CMakeFiles/zip.dir/zip_get_num_files.c.o
+[ 51%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_buffer.c.o
+[ 51%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_begin_write_cloning.c.o
+[ 53%] Preparing zip_source_win32a.3
+[ 53%] Preparing zip_source_win32handle.3
+[ 53%] Preparing zip_source_win32w.3
+[ 53%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_call.c.o
+[ 53%] Preparing zip_source_write.3
+[ 53%] Preparing zip_source_window_create.3
+[ 53%] Preparing zip_source_zip.3
+[ 53%] Building C object lib/CMakeFiles/zip.dir/zip_io_util.c.o
+[ 54%] Preparing zip_source_zip_file.3
+[ 54%] Preparing zip_stat.3
+[ 54%] Building C object lib/CMakeFiles/zip.dir/zip_libzip_version.c.o
+[ 54%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_close.c.o
+[ 54%] Preparing zip_stat_init.3
+[ 54%] Building C object lib/CMakeFiles/zip.dir/zip_memdup.c.o
+[ 54%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_commit_write.c.o
+[ 54%] Preparing zip_unchange_all.3
+[ 54%] Preparing zip_unchange.3
+[ 54%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_compress.c.o
+[ 54%] Building C object lib/CMakeFiles/zip.dir/zip_name_locate.c.o
+[ 54%] Building C object lib/CMakeFiles/zip.dir/zip_new.c.o
+[ 56%] Building C object lib/CMakeFiles/zip.dir/zip_pkware.c.o
+[ 56%] Building C object lib/CMakeFiles/zip.dir/zip_open.c.o
+[ 56%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_crc.c.o
+[ 56%] Preparing zip_unchange_archive.3
+[ 56%] Preparing zipcmp.1
+[ 56%] Building C object lib/CMakeFiles/zip.dir/zip_progress.c.o
+[ 56%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_error.c.o
+[ 57%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_file_common.c.o
+[ 59%] Preparing zipmerge.1
+[ 59%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_file_stdio.c.o
+[ 59%] Building C object lib/CMakeFiles/zip.dir/zip_realloc.c.o
+[ 59%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_free.c.o
+[ 59%] Preparing ziptool.1
+[ 59%] Building C object lib/CMakeFiles/zip.dir/zip_rename.c.o
+[ 59%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_function.c.o
+[ 59%] Built target man
+[ 59%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_get_dostime.c.o
+[ 59%] Building C object lib/CMakeFiles/zip.dir/zip_replace.c.o
+[ 60%] Building C object lib/CMakeFiles/zip.dir/zip_set_archive_comment.c.o
+[ 60%] Building C object lib/CMakeFiles/zip.dir/zip_set_archive_flag.c.o
+[ 60%] Building C object lib/CMakeFiles/zip.dir/zip_set_default_password.c.o
+[ 60%] Building C object lib/CMakeFiles/zip.dir/zip_set_file_comment.c.o
+[ 60%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_get_file_attributes.c.o
+[ 60%] Building C object lib/CMakeFiles/zip.dir/zip_set_file_compression.c.o
+[ 62%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_is_deleted.c.o
+[ 62%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_layered.c.o
+[ 62%] Building C object lib/CMakeFiles/zip.dir/zip_set_name.c.o
+[ 62%] Building C object lib/CMakeFiles/zip.dir/zip_source_accept_empty.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_at_eof.c.o
+[ 63%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_open.c.o
+[ 63%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_pass_to_lower_layer.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_begin_write.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_begin_write_cloning.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_buffer.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_call.c.o
+[ 63%] Building C object lib/CMakeFiles/zip.dir/zip_source_close.c.o
+[ 63%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_pkware_decode.c.o
+[ 65%] Building C object lib/CMakeFiles/zip.dir/zip_source_commit_write.c.o
+[ 65%] Building C object lib/CMakeFiles/zip.dir/zip_source_compress.c.o
+[ 65%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_pkware_encode.c.o
+[ 65%] Building C object lib/CMakeFiles/zip.dir/zip_source_crc.c.o
+[ 65%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_read.c.o
+[ 65%] Building C object lib/CMakeFiles/zip.dir/zip_source_error.c.o
+[ 66%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_remove.c.o
+[ 66%] Building C object lib/CMakeFiles/zip.dir/zip_source_file_common.c.o
+[ 66%] Building C object lib/CMakeFiles/zip.dir/zip_source_file_stdio.c.o
+[ 66%] Building C object lib/CMakeFiles/zip.dir/zip_source_free.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_function.c.o
+[ 68%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_rollback_write.c.o
+[ 68%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_seek.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_get_dostime.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_get_file_attributes.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_is_deleted.c.o
+[ 68%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_seek_write.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_layered.c.o
+[ 68%] Building C object lib/CMakeFiles/zip.dir/zip_source_open.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_pass_to_lower_layer.c.o
+[ 69%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_stat.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_pkware_decode.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_read.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_pkware_encode.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_remove.c.o
+[ 69%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_supports.c.o
+[ 69%] Building C object lib/CMakeFiles/zip.dir/zip_source_rollback_write.c.o
+[ 71%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_tell.c.o
+[ 71%] Building C object lib/CMakeFiles/zip.dir/zip_source_seek.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_seek_write.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_tell_write.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_window.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_write.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_zip.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_zip_new.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_stat.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_tell.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_supports.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_tell_write.c.o
+[ 72%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_stat.c.o
+[ 72%] Building C object lib/CMakeFiles/zip.dir/zip_source_window.c.o
+[ 74%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_stat_index.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_source_write.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_source_zip.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_source_zip_new.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_stat.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_stat_index.c.o
+[ 75%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_string.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_stat_init.c.o
+[ 75%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_stat_init.c.o
+[ 75%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_strerror.c.o
+[ 75%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_unchange.c.o
+[ 75%] Building C object lib/CMakeFiles/zip.dir/zip_strerror.c.o
+[ 75%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_unchange_all.c.o
+[ 77%] Building C object lib/CMakeFiles/zip.dir/zip_string.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_unchange_archive.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_unchange_data.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_utf-8.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_err_str.c.o
+[ 78%] Building C object lib/CMakeFiles/zip.dir/zip_unchange.c.o
+[ 78%] Building C object lib/CMakeFiles/zip.dir/zip_unchange_archive.c.o
+[ 78%] Building C object lib/CMakeFiles/zip.dir/zip_unchange_all.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_file_stdio_named.c.o
+[ 78%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_random_unix.c.o
+[ 78%] Building C object lib/CMakeFiles/zip.dir/zip_unchange_data.c.o
+[ 78%] Building C object lib/CMakeFiles/zip.dir/zip_utf-8.c.o
+[ 80%] Building C object lib/CMakeFiles/zip.dir/zip_err_str.c.o
+[ 80%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_algorithm_bzip2.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_algorithm_xz.c.o
+[ 81%] Building C object lib/CMakeFiles/zip.dir/zip_source_file_stdio_named.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_crypto_openssl.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_algorithm_zstd.c.o
+[ 81%] Building C object lib/CMakeFiles/zip.dir/zip_random_unix.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_winzip_aes.c.o
+[ 81%] Building C object lib/CMakeFiles/zip.dir/zip_algorithm_bzip2.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_winzip_aes_decode.c.o
+[ 81%] Building C object lib/CMakeFiles/zip_nonrandom.dir/zip_source_winzip_aes_encode.c.o
+[ 83%] Building C object lib/CMakeFiles/zip_nonrandom.dir/__/regress/programs/zip_nonrandom.c.o
+[ 83%] Building C object lib/CMakeFiles/zip.dir/zip_algorithm_xz.c.o
+[ 84%] Building C object lib/CMakeFiles/zip.dir/zip_crypto_openssl.c.o
+[ 84%] Building C object lib/CMakeFiles/zip.dir/zip_algorithm_zstd.c.o
+[ 84%] Building C object lib/CMakeFiles/zip.dir/zip_winzip_aes.c.o
+[ 84%] Building C object lib/CMakeFiles/zip.dir/zip_source_winzip_aes_decode.c.o
+[ 84%] Building C object lib/CMakeFiles/zip.dir/zip_source_winzip_aes_encode.c.o
+[ 84%] Linking C shared library libzip_nonrandom.so
+[ 84%] Linking C shared library libzip.so
+[ 84%] Built target zip_nonrandom
+[ 84%] Building C object regress/CMakeFiles/ziptool_regress_nonrandom.dir/programs/ziptool_regress.c.o
+[ 84%] Building C object regress/CMakeFiles/ziptool_regress_nonrandom.dir/programs/source_hole.c.o
+[ 84%] Built target zip
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c: In function ‘get_stdin_commands’:
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c:103:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  103 |     fgets(stdin_line, sizeof(stdin_line), stdin);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 84%] Building C object src/CMakeFiles/ziptool.dir/ziptool.c.o
+[ 86%] Building C object src/CMakeFiles/zipcmp.dir/zipcmp.c.o
+[ 86%] Building C object regress/CMakeFiles/crypto_clear.dir/programs/crypto_clear.c.o
+[ 86%] Building C object regress/CMakeFiles/add_from_filep.dir/programs/add_from_filep.c.o
+[ 86%] Building C object src/CMakeFiles/zipmerge.dir/zipmerge.c.o
+[ 86%] Building C object regress/CMakeFiles/exact_read_integrity.dir/programs/exact_read_integrity.c.o
+[ 86%] Building C object regress/CMakeFiles/filep_error.dir/programs/filep_error.c.o
+[ 86%] Building C object regress/CMakeFiles/fopen_unchanged.dir/programs/fopen_unchanged.c.o
+[ 86%] Building C object regress/CMakeFiles/fseek.dir/programs/fseek.c.o
+[ 87%] Building C object regress/CMakeFiles/can_clone_file.dir/programs/can_clone_file.c.o
+[ 87%] Linking C executable filep_error
+[ 87%] Linking C executable fopen_unchanged
+[ 87%] Linking C executable add_from_filep
+[ 87%] Building C object regress/CMakeFiles/crypto_clear.dir/__/lib/zip_crypto.c.o
+[ 87%] Linking C executable fseek
+[ 87%] Linking C executable can_clone_file
+[ 87%] Building C object regress/CMakeFiles/source_seek.dir/programs/source_seek.c.o
+[ 87%] Linking C executable zipmerge
+[ 87%] Linking C executable crypto_clear
+[ 89%] Linking C executable exact_read_integrity
+[ 89%] Built target filep_error
+[ 89%] Built target fopen_unchanged
+[ 89%] Built target can_clone_file
+[ 89%] Linking C executable source_seek
+[ 90%] Building C object regress/CMakeFiles/fread.dir/programs/fread.c.o
+[ 90%] Built target fseek
+[ 90%] Building C object src/CMakeFiles/zipcmp.dir/diff_output.c.o
+[ 90%] Built target add_from_filep
+[ 92%] Building C object regress/CMakeFiles/tryopen.dir/programs/tryopen.c.o
+[ 92%] Built target crypto_clear
+[ 92%] Building C object regress/CMakeFiles/hole.dir/programs/hole.c.o
+[ 92%] Building C object ossfuzz/CMakeFiles/zip_read_file_fuzzer.dir/zip_read_file_fuzzer.c.o
+[ 92%] Building C object regress/CMakeFiles/ziptool_regress.dir/programs/ziptool_regress.c.o
+[ 92%] Built target zipmerge
+[ 92%] Built target exact_read_integrity
+[ 92%] Linking C executable tryopen
+[ 92%] Building C object regress/CMakeFiles/ziptool_regress.dir/programs/source_hole.c.o
+[ 92%] Building C object ossfuzz/CMakeFiles/zip_read_file_fuzzer.dir/fuzz_main.c.o
+[ 92%] Building C object regress/CMakeFiles/hole.dir/programs/source_hole.c.o
+[ 92%] Built target source_seek
+[ 92%] Linking C executable fread
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c: In function ‘get_stdin_commands’:
+/srv/fb2/mei8085/0980-libzip-1-51c59888/regress/programs/ziptool_regress.c:103:5: warning: ignoring return value of ‘fgets’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  103 |     fgets(stdin_line, sizeof(stdin_line), stdin);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[ 93%] Linking C executable ziptool
+[ 93%] Building C object ossfuzz/CMakeFiles/zip_read_fuzzer.dir/zip_read_fuzzer.c.o
+[ 93%] Building C object ossfuzz/CMakeFiles/zip_read_fuzzer.dir/fuzz_main.c.o
+[ 93%] Building C object ossfuzz/CMakeFiles/zip_read_metadata_fuzzer.dir/zip_read_metadata_fuzzer.c.o
+[ 93%] Linking C executable zip_read_file_fuzzer
+[ 93%] Linking C executable zipcmp
+[ 93%] Building C object ossfuzz/CMakeFiles/zip_read_metadata_fuzzer.dir/fuzz_main.c.o
+[ 95%] Linking C executable zip_read_fuzzer
+[ 95%] Built target tryopen
+[ 95%] Building C object ossfuzz/CMakeFiles/zip_write_encrypt_aes256_file_fuzzer.dir/zip_write_encrypt_aes256_file_fuzzer.c.o
+[ 96%] Linking C executable ziptool_regress_nonrandom
+[ 96%] Built target fread
+[ 96%] Building C object ossfuzz/CMakeFiles/zip_write_encrypt_aes256_file_fuzzer.dir/fuzz_main.c.o
+[ 96%] Linking C executable zip_read_metadata_fuzzer
+[ 96%] Building C object ossfuzz/CMakeFiles/zip_write_encrypt_pkware_file_fuzzer.dir/zip_write_encrypt_pkware_file_fuzzer.c.o
+[ 96%] Built target ziptool
+[ 96%] Built target zip_read_file_fuzzer
+[ 96%] Built target zipcmp
+[ 98%] Linking C executable hole
+[ 98%] Building C object ossfuzz/CMakeFiles/zip_write_roundtrip_fuzzer.dir/zip_write_roundtrip_fuzzer.c.o
+[ 98%] Building C object ossfuzz/CMakeFiles/zip_write_encrypt_pkware_file_fuzzer.dir/fuzz_main.c.o
+[ 98%] Building C object examples/CMakeFiles/add-compressed-data.dir/add-compressed-data.c.o
+[ 98%] Building C object examples/CMakeFiles/autoclose-archive.dir/autoclose-archive.c.o
+[ 98%] Built target zip_read_fuzzer
+[100%] Linking C executable zip_write_encrypt_aes256_file_fuzzer
+[100%] Building C object examples/CMakeFiles/in-memory.dir/in-memory.c.o
+[100%] Building C object ossfuzz/CMakeFiles/zip_write_roundtrip_fuzzer.dir/fuzz_main.c.o
+[100%] Built target ziptool_regress_nonrandom
+[100%] Linking C executable zip_write_encrypt_pkware_file_fuzzer
+[100%] Building C object examples/CMakeFiles/open-crx.dir/open-crx.c.o
+[100%] Linking C executable add-compressed-data
+/srv/fb2/mei8085/0980-libzip-1-51c59888/ossfuzz/zip_write_roundtrip_fuzzer.c: In function ‘LLVMFuzzerTestOneInput’:
+/srv/fb2/mei8085/0980-libzip-1-51c59888/ossfuzz/zip_write_roundtrip_fuzzer.c:120:21: warning: writing 16 bytes into a region of size 15 [-Wstringop-overflow=]
+  120 |             name[k] = (char)(u8(&st) | 0x01);
+      |             ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/srv/fb2/mei8085/0980-libzip-1-51c59888/ossfuzz/zip_write_roundtrip_fuzzer.c:115:14: note: at offset [49, 64] into destination object ‘name’ of size 64
+  115 |         char name[64];
+      |              ^~~~
+[100%] Built target zip_read_metadata_fuzzer
+[100%] Built target hole
+[100%] Linking C executable autoclose-archive
+[100%] Linking C executable in-memory
+[100%] Linking C executable open-crx
+[100%] Built target zip_write_encrypt_aes256_file_fuzzer
+[100%] Linking C executable zip_write_roundtrip_fuzzer
+[100%] Built target add-compressed-data
+[100%] Built target zip_write_encrypt_pkware_file_fuzzer
+[100%] Built target autoclose-archive
+[100%] Built target open-crx
+[100%] Built target in-memory
+[100%] Built target zip_write_roundtrip_fuzzer
+[100%] Linking C executable ziptool_regress
+[100%] Built target ziptool_regress

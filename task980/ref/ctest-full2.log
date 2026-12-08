@@ -1,0 +1,413 @@
+Internal ctest changing into directory: /srv/fb2/mei8085/0980-libzip-1-51c59888/task980/build-full
+Test project /srv/fb2/mei8085/0980-libzip-1-51c59888/task980/build-full
+        Start   1: add_dir.test
+        Start   2: add_from_buffer.test
+        Start   3: add_from_file.test
+        Start   4: add_from_file_duplicate.test
+        Start   5: add_from_file_twice_duplicate.test
+        Start   6: add_from_file_unchange.test
+        Start   7: add_from_filep.test
+        Start   8: add_from_stdin.test
+        Start   9: add_from_zip_closed.test
+        Start  10: add_from_zip_deflated.test
+        Start  11: add_from_zip_deflated2.test
+        Start  12: add_from_zip_partial_deflated.test
+  1/201 Test   #1: add_dir.test .....................................   Passed    0.09 sec
+        Start  13: add_from_zip_partial_stored.test
+  2/201 Test   #4: add_from_file_duplicate.test .....................   Passed    0.09 sec
+        Start  14: add_from_zip_stored.test
+  3/201 Test   #2: add_from_buffer.test .............................   Passed    0.09 sec
+        Start  15: add_stored.test
+  4/201 Test   #6: add_from_file_unchange.test ......................   Passed    0.09 sec
+        Start  16: add_stored_in_memory.test
+  5/201 Test   #5: add_from_file_twice_duplicate.test ...............   Passed    0.10 sec
+        Start  17: buffer-fragment-read.test
+  6/201 Test   #7: add_from_filep.test ..............................   Passed    0.10 sec
+        Start  18: buffer-fragment-write.test
+  7/201 Test  #10: add_from_zip_deflated.test .......................   Passed    0.10 sec
+        Start  19: cancel_45.test
+  8/201 Test   #3: add_from_file.test ...............................   Passed    0.11 sec
+        Start  20: cancel_90.test
+  9/201 Test   #9: add_from_zip_closed.test .........................   Passed    0.10 sec
+        Start  21: changing-size-decreases-fixed.test
+ 10/201 Test   #8: add_from_stdin.test ..............................   Passed    0.11 sec
+        Start  22: changing-size-decreases.test
+ 11/201 Test  #12: add_from_zip_partial_deflated.test ...............   Passed    0.10 sec
+        Start  23: changing-size-increases-fixed.test
+ 12/201 Test  #11: add_from_zip_deflated2.test ......................   Passed    0.11 sec
+        Start  24: changing-size-increases-unchecked.test
+ 13/201 Test  #13: add_from_zip_partial_stored.test .................   Passed    0.10 sec
+        Start  25: changing-size-increases.test
+ 14/201 Test  #16: add_stored_in_memory.test ........................   Passed    0.09 sec
+        Start  26: check_torrentzip_fail.test
+ 15/201 Test  #14: add_from_zip_stored.test .........................   Passed    0.11 sec
+        Start  27: check_torrentzip_modified.test
+ 16/201 Test  #19: cancel_45.test ...................................   Passed    0.09 sec
+        Start  28: check_torrentzip_success.test
+ 17/201 Test  #15: add_stored.test ..................................   Passed    0.11 sec
+        Start  29: clone-buffer-add.test
+ 18/201 Test  #17: buffer-fragment-read.test ........................   Passed    0.10 sec
+        Start  30: clone-buffer-delete.test
+ 19/201 Test  #18: buffer-fragment-write.test .......................   Passed    0.10 sec
+        Start  31: clone-buffer-replace.test
+ 20/201 Test  #20: cancel_90.test ...................................   Passed    0.10 sec
+        Start  32: clone-fs-add.test
+ 21/201 Test  #24: changing-size-increases-unchecked.test ...........   Passed    0.09 sec
+        Start  33: clone-fs-delete.test
+ 22/201 Test  #23: changing-size-increases-fixed.test ...............   Passed    0.10 sec
+        Start  34: clone-fs-replace.test
+ 23/201 Test  #22: changing-size-decreases.test .....................   Passed    0.11 sec
+        Start  35: cm-default.test
+ 24/201 Test  #21: changing-size-decreases-fixed.test ...............   Passed    0.11 sec
+        Start  36: convert_to_torrentzip.test
+ 25/201 Test  #27: check_torrentzip_modified.test ...................   Passed    0.08 sec
+        Start  37: convert_to_torrentzip_ef.test
+ 26/201 Test  #26: check_torrentzip_fail.test .......................   Passed    0.09 sec
+        Start  38: count_entries.test
+ 27/201 Test  #28: check_torrentzip_success.test ....................   Passed    0.09 sec
+        Start  39: create_empty_keep.test
+ 28/201 Test  #29: clone-buffer-add.test ............................   Passed    0.09 sec
+        Start  40: crypto_clear.test
+ 29/201 Test  #32: clone-fs-add.test ................................***Skipped   0.08 sec
+        Start  41: decrypt-correct-password-aes128.test
+ 30/201 Test  #34: clone-fs-replace.test ............................***Skipped   0.08 sec
+        Start  42: decrypt-correct-password-aes192.test
+ 31/201 Test  #31: clone-buffer-replace.test ........................   Passed    0.10 sec
+        Start  43: decrypt-correct-password-aes256.test
+ 32/201 Test  #25: changing-size-increases.test .....................   Passed    0.12 sec
+        Start  44: decrypt-correct-password-pkware-2.test
+ 33/201 Test  #33: clone-fs-delete.test .............................***Skipped   0.10 sec
+        Start  45: decrypt-correct-password-pkware.test
+ 34/201 Test  #30: clone-buffer-delete.test .........................   Passed    0.11 sec
+        Start  46: decrypt-empty-file-badmac-aes256.test
+ 35/201 Test  #36: convert_to_torrentzip.test .......................   Passed    0.09 sec
+        Start  47: decrypt-empty-file-pkware.test
+ 36/201 Test  #35: cm-default.test ..................................   Passed    0.10 sec
+        Start  48: decrypt-no-password-aes256.test
+ 37/201 Test  #40: crypto_clear.test ................................   Passed    0.08 sec
+        Start  49: decrypt-wrong-password-aes128.test
+ 38/201 Test  #39: create_empty_keep.test ...........................   Passed    0.09 sec
+        Start  50: decrypt-wrong-password-aes192.test
+ 39/201 Test  #37: convert_to_torrentzip_ef.test ....................   Passed    0.10 sec
+        Start  51: decrypt-wrong-password-aes256.test
+ 40/201 Test  #41: decrypt-correct-password-aes128.test .............   Passed    0.09 sec
+        Start  52: decrypt-wrong-password-pkware-2.test
+ 41/201 Test  #44: decrypt-correct-password-pkware-2.test ...........   Passed    0.09 sec
+        Start  53: decrypt-wrong-password-pkware.test
+ 42/201 Test  #42: decrypt-correct-password-aes192.test .............   Passed    0.10 sec
+        Start  54: delete_add_same.test
+ 43/201 Test  #45: decrypt-correct-password-pkware.test .............   Passed    0.10 sec
+        Start  55: delete_invalid.test
+ 44/201 Test  #43: decrypt-correct-password-aes256.test .............   Passed    0.11 sec
+        Start  56: delete_last.test
+ 45/201 Test  #46: decrypt-empty-file-badmac-aes256.test ............   Passed    0.10 sec
+        Start  57: delete_last_keep.test
+ 46/201 Test  #47: decrypt-empty-file-pkware.test ...................   Passed    0.09 sec
+        Start  58: delete_multiple_last.test
+ 47/201 Test  #48: decrypt-no-password-aes256.test ..................   Passed    0.09 sec
+        Start  59: delete_multiple_partial.test
+ 48/201 Test  #49: decrypt-wrong-password-aes128.test ...............   Passed    0.09 sec
+        Start  60: delete_renamed_rename.test
+ 49/201 Test  #50: decrypt-wrong-password-aes192.test ...............   Passed    0.09 sec
+        Start  61: encrypt.test
+ 50/201 Test  #51: decrypt-wrong-password-aes256.test ...............   Passed    0.10 sec
+        Start  62: encryption-nonrandom-aes128.test
+ 51/201 Test  #52: decrypt-wrong-password-pkware-2.test .............   Passed    0.09 sec
+        Start  63: encryption-nonrandom-aes192.test
+ 52/201 Test  #53: decrypt-wrong-password-pkware.test ...............   Passed    0.09 sec
+        Start  64: encryption-nonrandom-aes256-large.test
+ 53/201 Test  #56: delete_last.test .................................   Passed    0.09 sec
+        Start  65: encryption-nonrandom-aes256.test
+ 54/201 Test  #58: delete_multiple_last.test ........................   Passed    0.09 sec
+        Start  66: encryption-nonrandom-pkware-2.test
+ 55/201 Test  #55: delete_invalid.test ..............................   Passed    0.10 sec
+        Start  67: encryption-nonrandom-pkware.test
+ 56/201 Test  #54: delete_add_same.test .............................   Passed    0.11 sec
+        Start  68: encryption-random-aes128.test
+ 57/201 Test  #57: delete_last_keep.test ............................   Passed    0.10 sec
+        Start  69: encryption-random-pkware.test
+ 58/201 Test  #59: delete_multiple_partial.test .....................   Passed    0.12 sec
+        Start  70: encryption-remove.test
+ 59/201 Test  #60: delete_renamed_rename.test .......................   Passed    0.09 sec
+        Start  71: encryption-stat.test
+ 60/201 Test  #61: encrypt.test .....................................   Passed    0.10 sec
+        Start  72: exact-read-integrity.test
+ 61/201 Test  #63: encryption-nonrandom-aes192.test .................   Passed    0.09 sec
+        Start  73: extra_add.test
+ 62/201 Test  #62: encryption-nonrandom-aes128.test .................   Passed    0.10 sec
+        Start  74: extra_add_multiple.test
+ 63/201 Test  #64: encryption-nonrandom-aes256-large.test ...........   Passed    0.09 sec
+        Start  75: extra_count.test
+ 64/201 Test  #66: encryption-nonrandom-pkware-2.test ...............   Passed    0.09 sec
+        Start  76: extra_count_by_id.test
+ 65/201 Test  #65: encryption-nonrandom-aes256.test .................   Passed    0.10 sec
+        Start  77: extra_count_ignore_zip64.test
+ 66/201 Test  #67: encryption-nonrandom-pkware.test .................   Passed    0.10 sec
+        Start  78: extra_delete.test
+ 67/201 Test  #68: encryption-random-aes128.test ....................   Passed    0.10 sec
+        Start  79: extra_delete_by_id.test
+ 68/201 Test  #69: encryption-random-pkware.test ....................   Passed    0.10 sec
+        Start  80: extra_field_align.test
+ 69/201 Test  #71: encryption-stat.test .............................   Passed    0.08 sec
+        Start  81: extra_get.test
+ 70/201 Test  #70: encryption-remove.test ...........................   Passed    0.12 sec
+        Start  82: extra_get_by_id.test
+ 71/201 Test  #73: extra_add.test ...................................   Passed    0.09 sec
+        Start  83: extra_set.test
+ 72/201 Test  #74: extra_add_multiple.test ..........................   Passed    0.10 sec
+        Start  84: extra_set_invalid_index.test
+ 73/201 Test  #75: extra_count.test .................................   Passed    0.11 sec
+        Start  85: extra_set_modify_c.test
+ 74/201 Test  #72: exact-read-integrity.test ........................   Passed    0.14 sec
+        Start  86: extra_set_modify_l.test
+ 75/201 Test  #76: extra_count_by_id.test ...........................   Passed    0.11 sec
+        Start  87: fdopen_ok.test
+ 76/201 Test  #78: extra_delete.test ................................   Passed    0.11 sec
+        Start  88: file_comment_encmismatch.test
+ 77/201 Test  #77: extra_count_ignore_zip64.test ....................   Passed    0.13 sec
+        Start  89: filep_error.test
+ 78/201 Test  #79: extra_delete_by_id.test ..........................   Passed    0.12 sec
+        Start  90: fopen_multiple.test
+ 79/201 Test  #80: extra_field_align.test ...........................   Passed    0.12 sec
+        Start  91: fopen_multiple_reopen.test
+ 80/201 Test  #81: extra_get.test ...................................   Passed    0.11 sec
+        Start  92: fopen_unchanged.test
+ 81/201 Test  #83: extra_set.test ...................................   Passed    0.09 sec
+        Start  93: fread.test
+ 82/201 Test  #82: extra_get_by_id.test .............................   Passed    0.12 sec
+        Start  94: fseek_deflated.test
+ 83/201 Test  #85: extra_set_modify_c.test ..........................   Passed    0.10 sec
+        Start  95: fseek_fail.test
+ 84/201 Test  #84: extra_set_invalid_index.test .....................   Passed    0.11 sec
+        Start  96: fseek_ok.test
+ 85/201 Test  #86: extra_set_modify_l.test ..........................   Passed    0.10 sec
+        Start  97: get_comment.test
+ 86/201 Test  #87: fdopen_ok.test ...................................   Passed    0.11 sec
+        Start  98: get_comment_long.test
+ 87/201 Test  #88: file_comment_encmismatch.test ....................   Passed    0.11 sec
+        Start  99: hmac-error.test
+ 88/201 Test  #89: filep_error.test .................................   Passed    0.10 sec
+        Start 100: junk_at_end.test
+ 89/201 Test  #92: fopen_unchanged.test .............................   Passed    0.09 sec
+        Start 101: junk_at_start.test
+ 90/201 Test  #90: fopen_multiple.test ..............................   Passed    0.11 sec
+        Start 102: mtime-dstpoint.test
+ 91/201 Test  #91: fopen_multiple_reopen.test .......................   Passed    0.11 sec
+        Start 103: mtime-post-dstpoint.test
+ 92/201 Test  #93: fread.test .......................................   Passed    0.12 sec
+        Start 104: mtime-pre-dstpoint.test
+ 93/201 Test  #38: count_entries.test ...............................   Passed    0.59 sec
+        Start 105: name_locate-cp437.test
+ 94/201 Test  #95: fseek_fail.test ..................................   Passed    0.10 sec
+        Start 106: name_locate-utf8.test
+ 95/201 Test  #94: fseek_deflated.test ..............................   Passed    0.11 sec
+        Start 107: name_locate.test
+ 96/201 Test  #96: fseek_ok.test ....................................   Passed    0.11 sec
+        Start 108: open_archive_comment_wrong.test
+ 97/201 Test  #97: get_comment.test .................................   Passed    0.11 sec
+        Start 109: open_cons_extrabytes.test
+ 98/201 Test #100: junk_at_end.test .................................   Passed    0.09 sec
+        Start 110: open_empty.test
+ 99/201 Test  #98: get_comment_long.test ............................   Passed    0.11 sec
+        Start 111: open_empty_2.test
+100/201 Test #101: junk_at_start.test ...............................   Passed    0.09 sec
+        Start 112: open_extrabytes.test
+101/201 Test  #99: hmac-error.test ..................................   Passed    0.11 sec
+        Start 113: open_file_count.test
+102/201 Test #102: mtime-dstpoint.test ..............................   Passed    0.11 sec
+        Start 114: open_filename_duplicate.test
+103/201 Test #103: mtime-post-dstpoint.test .........................   Passed    0.11 sec
+        Start 115: open_filename_duplicate_consistency.test
+104/201 Test #104: mtime-pre-dstpoint.test ..........................   Passed    0.09 sec
+        Start 116: open_filename_duplicate_empty.test
+105/201 Test #106: name_locate-utf8.test ............................   Passed    0.09 sec
+        Start 117: open_filename_duplicate_empty_consistency.test
+106/201 Test #105: name_locate-cp437.test ...........................   Passed    0.10 sec
+        Start 118: open_filename_empty.test
+107/201 Test #107: name_locate.test .................................   Passed    0.11 sec
+        Start 119: open_incons.test
+108/201 Test #109: open_cons_extrabytes.test ........................   Passed    0.09 sec
+        Start 120: open_incons_eocd64_gap.test
+109/201 Test #108: open_archive_comment_wrong.test ..................   Passed    0.10 sec
+        Start 121: open_incons_overlap.test
+110/201 Test #111: open_empty_2.test ................................   Passed    0.09 sec
+        Start 122: open_incons_span.test
+111/201 Test #110: open_empty.test ..................................   Passed    0.10 sec
+        Start 123: open_incons_utf8_nul_in_name.test
+112/201 Test #112: open_extrabytes.test .............................   Passed    0.10 sec
+        Start 124: open_incons_utf8_surrogate.test
+113/201 Test #113: open_file_count.test .............................   Passed    0.10 sec
+        Start 125: open_incons_zip64_overflow.test
+114/201 Test #114: open_filename_duplicate.test .....................   Passed    0.09 sec
+        Start 126: open_many_fail.test
+115/201 Test #116: open_filename_duplicate_empty.test ...............   Passed    0.09 sec
+        Start 127: open_many_ok.test
+116/201 Test #115: open_filename_duplicate_consistency.test .........   Passed    0.11 sec
+        Start 128: open_multidisk.test
+117/201 Test #117: open_filename_duplicate_empty_consistency.test ...   Passed    0.10 sec
+        Start 129: open_new_but_exists.test
+118/201 Test #118: open_filename_empty.test .........................   Passed    0.10 sec
+        Start 130: open_new_ok.test
+119/201 Test #121: open_incons_overlap.test .........................   Passed    0.08 sec
+        Start 131: open_nonarchive.test
+120/201 Test #120: open_incons_eocd64_gap.test ......................   Passed    0.10 sec
+        Start 132: open_nosuchfile.test
+121/201 Test #122: open_incons_span.test ............................   Passed    0.09 sec
+        Start 133: open_ok.test
+122/201 Test #123: open_incons_utf8_nul_in_name.test ................   Passed    0.09 sec
+        Start 134: open_too_short.test
+123/201 Test #119: open_incons.test .................................   Passed    0.13 sec
+        Start 135: open_truncate.test
+124/201 Test #124: open_incons_utf8_surrogate.test ..................   Passed    0.09 sec
+        Start 136: open_truncated.test
+125/201 Test #125: open_incons_zip64_overflow.test ..................   Passed    0.11 sec
+        Start 137: open_zip64_3mf.test
+126/201 Test #129: open_new_but_exists.test .........................   Passed    0.09 sec
+        Start 138: open_zip64_local_both_sizes.test
+127/201 Test #128: open_multidisk.test ..............................   Passed    0.10 sec
+        Start 139: open_zip64_ok.test
+128/201 Test #130: open_new_ok.test .................................   Passed    0.10 sec
+        Start 140: progress.test
+129/201 Test #131: open_nonarchive.test .............................   Passed    0.09 sec
+        Start 141: read_incons.test
+130/201 Test #132: open_nosuchfile.test .............................   Passed    0.09 sec
+        Start 142: read_partial_incons_stored_past.test
+131/201 Test #134: open_too_short.test ..............................   Passed    0.09 sec
+        Start 143: read_partial_incons_stored_shorter.test
+132/201 Test #133: open_ok.test .....................................   Passed    0.10 sec
+        Start 144: read_past_eof.test
+133/201 Test #135: open_truncate.test ...............................   Passed    0.09 sec
+        Start 145: read_seek_read.test
+134/201 Test #136: open_truncated.test ..............................   Passed    0.10 sec
+        Start 146: rename_ascii.test
+135/201 Test #137: open_zip64_3mf.test ..............................   Passed    0.10 sec
+        Start 147: rename_cp437.test
+136/201 Test #138: open_zip64_local_both_sizes.test .................   Passed    0.11 sec
+        Start 148: rename_deleted.test
+137/201 Test #139: open_zip64_ok.test ...............................   Passed    0.12 sec
+        Start 149: rename_fail.test
+138/201 Test #140: progress.test ....................................   Passed    0.11 sec
+        Start 150: rename_ok.test
+139/201 Test #141: read_incons.test .................................   Passed    0.11 sec
+        Start 151: rename_utf8.test
+140/201 Test #142: read_partial_incons_stored_past.test .............   Passed    0.11 sec
+        Start 152: rename_utf8_encmismatch.test
+141/201 Test #143: read_partial_incons_stored_shorter.test ..........   Passed    0.11 sec
+        Start 153: reopen.test
+142/201 Test #145: read_seek_read.test ..............................   Passed    0.11 sec
+        Start 154: reopen_partial.test
+143/201 Test #144: read_past_eof.test ...............................   Passed    0.12 sec
+        Start 155: reopen_partial_rest.test
+144/201 Test #146: rename_ascii.test ................................   Passed    0.11 sec
+        Start 156: replace_set_stored.test
+145/201 Test #147: rename_cp437.test ................................   Passed    0.12 sec
+        Start 157: set_comment_all.test
+146/201 Test #126: open_many_fail.test ..............................   Passed    0.33 sec
+        Start 158: set_comment_localonly.test
+147/201 Test #148: rename_deleted.test ..............................   Passed    0.10 sec
+        Start 159: set_comment_removeglobal.test
+148/201 Test #149: rename_fail.test .................................   Passed    0.10 sec
+        Start 160: set_comment_revert.test
+149/201 Test #150: rename_ok.test ...................................   Passed    0.11 sec
+        Start 161: set_compression_broken_bzip2_to_deflate.test
+150/201 Test #151: rename_utf8.test .................................   Passed    0.12 sec
+        Start 162: set_compression_bzip2_to_deflate.test
+151/201 Test #152: rename_utf8_encmismatch.test .....................   Passed    0.11 sec
+        Start 163: set_compression_deflate_to_bzip2.test
+152/201 Test #153: reopen.test ......................................   Passed    0.12 sec
+        Start 164: set_compression_deflate_to_deflate.test
+153/201 Test #155: reopen_partial_rest.test .........................   Passed    0.10 sec
+        Start 165: set_compression_deflate_to_store.test
+154/201 Test #156: replace_set_stored.test ..........................   Passed    0.10 sec
+        Start 166: set_compression_lzma_no_eos_to_store.test
+155/201 Test #154: reopen_partial.test ..............................   Passed    0.13 sec
+        Start 167: set_compression_lzma_to_store.test
+156/201 Test #159: set_comment_removeglobal.test ....................   Passed    0.10 sec
+        Start 168: set_compression_store_to_bzip2.test
+157/201 Test #158: set_comment_localonly.test .......................   Passed    0.11 sec
+        Start 169: set_compression_store_to_deflate.test
+158/201 Test #160: set_comment_revert.test ..........................   Passed    0.11 sec
+        Start 170: set_compression_store_to_lzma.test
+159/201 Test #157: set_comment_all.test .............................   Passed    0.13 sec
+        Start 171: set_compression_store_to_store.test
+160/201 Test #161: set_compression_broken_bzip2_to_deflate.test .....   Passed    0.12 sec
+        Start 172: set_compression_store_to_xz.test
+161/201 Test #164: set_compression_deflate_to_deflate.test ..........   Passed    0.11 sec
+        Start 173: set_compression_store_to_zstd.test
+162/201 Test #162: set_compression_bzip2_to_deflate.test ............   Passed    0.14 sec
+        Start 174: set_compression_unknown.test
+163/201 Test #165: set_compression_deflate_to_store.test ............   Passed    0.12 sec
+        Start 175: set_compression_xz_to_store.test
+164/201 Test #163: set_compression_deflate_to_bzip2.test ............   Passed    0.15 sec
+        Start 176: set_compression_zstd_to_store.test
+165/201 Test #166: set_compression_lzma_no_eos_to_store.test ........   Passed    0.12 sec
+        Start 177: set_file_dostime.test
+166/201 Test #167: set_compression_lzma_to_store.test ...............   Passed    0.13 sec
+        Start 178: set_file_mtime.test
+167/201 Test #168: set_compression_store_to_bzip2.test ..............   Passed    0.12 sec
+        Start 179: set_file_mtime_pkware.test
+168/201 Test #172: set_compression_store_to_xz.test .................   Passed    0.11 sec
+        Start 180: source_seek.test
+169/201 Test #169: set_compression_store_to_deflate.test ............   Passed    0.14 sec
+        Start 181: stat_index_cp437_guess.test
+170/201 Test #171: set_compression_store_to_store.test ..............   Passed    0.13 sec
+        Start 182: stat_index_cp437_raw.test
+171/201 Test #170: set_compression_store_to_lzma.test ...............   Passed    0.13 sec
+        Start 183: stat_index_cp437_strict.test
+172/201 Test #174: set_compression_unknown.test .....................   Passed    0.10 sec
+        Start 184: stat_index_fileorder.test
+173/201 Test #173: set_compression_store_to_zstd.test ...............   Passed    0.11 sec
+        Start 185: stat_index_streamed.test
+174/201 Test #175: set_compression_xz_to_store.test .................   Passed    0.11 sec
+        Start 186: stat_index_streamed_zip64.test
+175/201 Test #177: set_file_dostime.test ............................   Passed    0.10 sec
+        Start 187: stat_index_utf8_guess.test
+176/201 Test #176: set_compression_zstd_to_store.test ...............   Passed    0.12 sec
+        Start 188: stat_index_utf8_raw.test
+177/201 Test #179: set_file_mtime_pkware.test .......................   Passed    0.09 sec
+        Start 189: stat_index_utf8_strict.test
+178/201 Test #178: set_file_mtime.test ..............................   Passed    0.11 sec
+        Start 190: stat_index_utf8_unmarked_strict.test
+179/201 Test #180: source_seek.test .................................   Passed    0.08 sec
+        Start 191: stat_index_zip64.test
+180/201 Test #182: stat_index_cp437_raw.test ........................   Passed    0.10 sec
+        Start 192: truncate_empty_keep.test
+181/201 Test #181: stat_index_cp437_guess.test ......................   Passed    0.11 sec
+        Start 193: unchange-delete-namelocate.test
+182/201 Test #183: stat_index_cp437_strict.test .....................   Passed    0.11 sec
+        Start 194: utf-8-standardization.test
+183/201 Test #184: stat_index_fileorder.test ........................   Passed    0.09 sec
+        Start 195: want_torrentzip_stat.test
+184/201 Test #185: stat_index_streamed.test .........................   Passed    0.09 sec
+        Start 196: zip-in-archive-comment.test
+185/201 Test #186: stat_index_streamed_zip64.test ...................   Passed    0.10 sec
+        Start 197: zip64-in-archive-comment.test
+186/201 Test #187: stat_index_utf8_guess.test .......................   Passed    0.10 sec
+        Start 198: zip64_creation.test
+187/201 Test #188: stat_index_utf8_raw.test .........................   Passed    0.10 sec
+        Start 199: zip64_stored_creation.test
+188/201 Test #189: stat_index_utf8_strict.test ......................   Passed    0.11 sec
+        Start 200: zipcmp_zip_dir.test
+189/201 Test #190: stat_index_utf8_unmarked_strict.test .............   Passed    0.11 sec
+        Start 201: zipcmp_zip_dir_slash.test
+190/201 Test #191: stat_index_zip64.test ............................   Passed    0.11 sec
+191/201 Test #192: truncate_empty_keep.test .........................   Passed    0.09 sec
+192/201 Test #193: unchange-delete-namelocate.test ..................   Passed    0.10 sec
+193/201 Test #195: want_torrentzip_stat.test ........................   Passed    0.09 sec
+194/201 Test #194: utf-8-standardization.test .......................   Passed    0.10 sec
+195/201 Test #196: zip-in-archive-comment.test ......................   Passed    0.09 sec
+196/201 Test #197: zip64-in-archive-comment.test ....................   Passed    0.08 sec
+197/201 Test #201: zipcmp_zip_dir_slash.test ........................   Passed    0.07 sec
+198/201 Test #200: zipcmp_zip_dir.test ..............................   Passed    0.08 sec
+199/201 Test #127: open_many_ok.test ................................   Passed    1.85 sec
+200/201 Test #199: zip64_stored_creation.test .......................   Passed    2.39 sec
+201/201 Test #198: zip64_creation.test ..............................   Passed   20.93 sec
+
+100% tests passed, 0 tests failed out of 201
+
+Total Test time (real) =  22.71 sec
+
+The following tests did not run:
+	 32 - clone-fs-add.test (Skipped)
+	 33 - clone-fs-delete.test (Skipped)
+	 34 - clone-fs-replace.test (Skipped)

@@ -1,0 +1,271 @@
+{
+  "sha": "99d33cc7a3b9395478c468fbdc71f783442b1d05",
+  "node_id": "C_kwDOAxgiDtoAKDk5ZDMzY2M3YTNiOTM5NTQ3OGM0NjhmYmRjNzFmNzgzNDQyYjFkMDU",
+  "commit": {
+    "author": {
+      "name": "Atsuki Nohira",
+      "email": "nohira14@gmail.com",
+      "date": "2026-11-18T12:05:54Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-11-18T12:05:54Z"
+    },
+    "message": "Reject overlapping entries when ZIP_CHECKCONS is set (fixes #354) (#648)\n\n* Reject archives with overlapping entries in consistency check.\n\n* Reject archives with overlapping entries in consistency check.\n\n* Reject archives with overlapping entries in consistency check.\n\n* checkcons: reject gaps between entries and entry/central-directory overlap\n\n* regress: tests for entry span layout checks\n\n* regress: tests for entry span layout checks",
+    "tree": {
+      "sha": "f404e3b0cb51a448afe983478c7dd7dedd376d66",
+      "url": "https://api.github.com/repos/nih-at/libzip/git/trees/f404e3b0cb51a448afe983478c7dd7dedd376d66"
+    },
+    "url": "https://api.github.com/repos/nih-at/libzip/git/commits/99d33cc7a3b9395478c468fbdc71f783442b1d05",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/ZSiCRC1aQ7uu5UhlAAAAFQQALCCSno/VD1FT9ZuZ06fq1Nj\n9vucvU2Xy0LEiDCglTQmz9ASh4xxO98Eqy0kF5PwxjBYr4jLL9mjP18GsNvytmsN\nqgWQbLTBhV+dePHCehBGTRslorMJo0mUCnT5tqrxhDOZ4AhmXBbtWWD1/vEO238F\nW9yDHMuoW62Z9/vEbbnY3Xytb4Q2yl0j2kIMtI3PUEuGARmK2yY4hukRcZbSISjo\nY2wAD/gqgdoSX0SqchiYi9Bxr320x9kAGjFEpKce0Ut1rZeP4ASFtAl9+zz6YNt0\nY0OwRlxCIvOE8AlNsf0N2Ofn/hcvgoWm8wij9DuOUERKyxPVvbfwc1Hnt3LGfAt0\nnPegC7RsTxiUzrOeC9C8q6Ee1imZZuce6yPxVqMzDVUQNxnXFu7hYj7YKGcg37oz\nxXt3YQXDVL8KWHgHFOzk66TbeffllKzOz75+b7Qna69gOUBOi/p8pnFzHBTjQwkr\nEU9WXIEWNaqXrkGNogroybpghg61RprI/1m7+Jp8I87F7ncWnx6RJQ6hvP50f2Iu\nNjb9UqTHltIMOEGLIjn/XMs1vBK/dnZX0k3V8nbXGHfnqxT/tmm7j1UASFursZWD\nLblHwjSf3ThN7MFB0XTJ9hSsbiUCjaEsrp1sDYKPLWZMAsvHUYesa342dMZNqwCu\nqRjPJgRnHSF5u64jO+qR\n=BNxv\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree f404e3b0cb51a448afe983478c7dd7dedd376d66\nparent b45793e8842b84a02554fa810e971c0227a06034\nauthor Atsuki Nohira <nohira14@gmail.com> 1795003554 +0900\ncommitter GitHub <noreply@github.com> 1795003554 +0100\n\nReject overlapping entries when ZIP_CHECKCONS is set (fixes #354) (#648)\n\n* Reject archives with overlapping entries in consistency check.\n\n* Reject archives with overlapping entries in consistency check.\n\n* Reject archives with overlapping entries in consistency check.\n\n* checkcons: reject gaps between entries and entry/central-directory overlap\n\n* regress: tests for entry span layout checks\n\n* regress: tests for entry span layout checks",
+      "verified_at": "2026-11-18T12:05:55Z"
+    }
+  },
+  "url": "https://api.github.com/repos/nih-at/libzip/commits/99d33cc7a3b9395478c468fbdc71f783442b1d05",
+  "html_url": "https://github.com/nih-at/libzip/commit/99d33cc7a3b9395478c468fbdc71f783442b1d05",
+  "comments_url": "https://api.github.com/repos/nih-at/libzip/commits/99d33cc7a3b9395478c468fbdc71f783442b1d05/comments",
+  "author": {
+    "login": "maro114510",
+    "id": 95130624,
+    "node_id": "U_kgDOBauUAA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/95130624?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/maro114510",
+    "html_url": "https://github.com/maro114510",
+    "followers_url": "https://api.github.com/users/maro114510/followers",
+    "following_url": "https://api.github.com/users/maro114510/following{/other_user}",
+    "gists_url": "https://api.github.com/users/maro114510/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/maro114510/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/maro114510/subscriptions",
+    "organizations_url": "https://api.github.com/users/maro114510/orgs",
+    "repos_url": "https://api.github.com/users/maro114510/repos",
+    "events_url": "https://api.github.com/users/maro114510/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/maro114510/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "b45793e8842b84a02554fa810e971c0227a06034",
+      "url": "https://api.github.com/repos/nih-at/libzip/commits/b45793e8842b84a02554fa810e971c0227a06034",
+      "html_url": "https://github.com/nih-at/libzip/commit/b45793e8842b84a02554fa810e971c0227a06034"
+    }
+  ],
+  "stats": {
+    "total": 178,
+    "additions": 168,
+    "deletions": 10
+  },
+  "files": [
+    {
+      "sha": "4f0b117d5f9b0497c655d5aded54c5ef19c9b673",
+      "filename": "lib/zip_dirent.c",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 3,
+      "changes": 12,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzip_dirent.c",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzip_dirent.c",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/lib%2Fzip_dirent.c?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -371,18 +371,22 @@ zip_dirent_t *_zip_dirent_new(void) {\n \n    If local is true, it reads a local header instead of a central directory entry.\n \n-   Returns size of dirent read if successful. On error, error is filled in and -1 is returned.\n+   Returns size of dirent read if successful. For local headers, the\n+   returned size includes the size of the data descriptor if the entry\n+   uses one, but not the size of the compressed data. On error, error\n+   is filled in and -1 is returned.\n */\n \n zip_int64_t _zip_dirent_read(zip_dirent_t *zde, zip_source_t *src, zip_buffer_t *buffer, bool local, bool is_zip64, zip_uint64_t central_compressed_size, bool check_consistency, zip_error_t *error) {\n     zip_uint8_t buf[CDENTRYSIZE];\n-    zip_uint32_t size, variable_size;\n+    zip_uint32_t data_descriptor_size, size, variable_size;\n     zip_uint16_t filename_len, comment_len, ef_len;\n     zip_string_t *utf8_string;\n     zip_extra_field_t **efp;\n \n     bool from_buffer = (buffer != NULL);\n \n+    data_descriptor_size = 0;\n     size = local ? LENTRYSIZE : CDENTRYSIZE;\n \n     if (buffer) {\n@@ -627,8 +631,10 @@ zip_int64_t _zip_dirent_read(zip_dirent_t *zde, zip_source_t *src, zip_buffer_t\n         if (zip_source_seek(src, central_compressed_size, SEEK_CUR) != 0 || (buffer = _zip_buffer_new_from_source(src, MAX_DATA_DESCRIPTOR_LENGTH, buf, error)) == NULL) {\n             return -1;\n         }\n+        data_descriptor_size = 4 + (is_zip64 ? 16 : 8);\n         if (memcmp(_zip_buffer_peek(buffer, MAGIC_LEN), DATADES_MAGIC, MAGIC_LEN) == 0) {\n             _zip_buffer_skip(buffer, MAGIC_LEN);\n+            data_descriptor_size += MAGIC_LEN;\n         }\n         df_crc = _zip_buffer_get_32(buffer);\n         df_comp_size = is_zip64 ? _zip_buffer_get_64(buffer) : _zip_buffer_get_32(buffer);\n@@ -664,7 +670,7 @@ zip_int64_t _zip_dirent_read(zip_dirent_t *zde, zip_source_t *src, zip_buffer_t\n     efp = local ? &zde->extra_fields.local : &zde->extra_fields.central;\n     *efp = _zip_ef_remove_internal(*efp);\n \n-    return (zip_int64_t)size + (zip_int64_t)variable_size;\n+    return (zip_int64_t)size + (zip_int64_t)variable_size + (zip_int64_t)data_descriptor_size;\n }\n \n bool zip_dirent_process_ef_zip64(zip_dirent_t *zde, const zip_uint8_t *ef, zip_uint64_t got_len, bool local, zip_error_t *error) {"
+    },
+    {
+      "sha": "3d184016abed1804bd408016fa9a65f6b76e9c13",
+      "filename": "lib/zip_open.c",
+      "status": "modified",
+      "additions": 114,
+      "deletions": 4,
+      "changes": 118,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzip_open.c",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzip_open.c",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/lib%2Fzip_open.c?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -515,22 +515,53 @@ static bool check_magic(zip_uint64_t offset, zip_buffer_t *buffer, zip_uint64_t\n }\n \n \n+typedef struct zip_entry_span {\n+    zip_uint64_t start; /* offset of the local header */\n+    zip_uint64_t end;   /* offset just past the end of the entry's data, including its data descriptor if it uses one */\n+    zip_uint64_t index; /* index of the entry in the central directory */\n+} zip_entry_span_t;\n+\n+\n+static int _zip_entry_span_compare(const void *a, const void *b) {\n+    const zip_entry_span_t *span_a = (const zip_entry_span_t *)a;\n+    const zip_entry_span_t *span_b = (const zip_entry_span_t *)b;\n+\n+    if (span_a->start != span_b->start) {\n+        return span_a->start < span_b->start ? -1 : 1;\n+    }\n+    if (span_a->end != span_b->end) {\n+        return span_a->end > span_b->end ? -1 : 1;\n+    }\n+    return 0;\n+}\n+\n+\n /* _zip_checkcons:\n    Checks the consistency of the central directory by comparing central\n-   directory entries with local headers and checking for plausible\n-   file and header offsets. Returns -1 if not plausible, else the\n-   difference between the lowest and the highest fileposition reached */\n+   directory entries with local headers, checking for plausible\n+   file and header offsets, and checking that the local headers and\n+   data of the entries cover the archive from the first local header\n+   up to the central directory without overlapping or leaving gaps.\n+   Returns -1 if not plausible, else the difference between the lowest\n+   and the highest fileposition reached */\n \n static zip_int64_t _zip_checkcons(zip_t *za, zip_cdir_t *cd, zip_error_t *error) {\n     zip_uint64_t i;\n     zip_uint64_t min, max, j, tail_length;\n+    zip_entry_span_t *spans = NULL;\n+    zip_int64_t local_metadata_size;\n     struct zip_dirent temp;\n     int detail;\n \n     _zip_dirent_init(&temp);\n     if (cd->nentry) {\n         max = cd->entry[0].orig->offset;\n         min = cd->entry[0].orig->offset;\n+\n+        if ((spans = (zip_entry_span_t *)malloc(cd->nentry * sizeof(*spans))) == NULL) {\n+            zip_error_set(error, ZIP_ER_MEMORY, 0);\n+            return -1;\n+        }\n     }\n     else {\n         min = max = 0;\n@@ -553,12 +584,14 @@ static zip_int64_t _zip_checkcons(zip_t *za, zip_cdir_t *cd, zip_error_t *error)\n         }\n         if (min > (zip_uint64_t)cd->offset) {\n             zip_error_set(error, ZIP_ER_NOZIP, 0);\n+            free(spans);\n             return -1;\n         }\n \n         tail_length = _zip_string_length(cd->entry[i].orig->filename) + LENTRYSIZE;\n         if (ZIP_CHECK_ADD_OVERFLOW(cd->entry[i].orig->comp_size, tail_length) || ZIP_CHECK_ADD_OVERFLOW(cd->entry[i].orig->offset + tail_length, cd->entry[i].orig->comp_size)) {\n             zip_error_set(error, ZIP_ER_NOZIP, 0);\n+            free(spans);\n             return -1;\n         }\n         j = cd->entry[i].orig->offset + cd->entry[i].orig->comp_size + tail_length;\n@@ -568,27 +601,53 @@ static zip_int64_t _zip_checkcons(zip_t *za, zip_cdir_t *cd, zip_error_t *error)\n         }\n         if (max > (zip_uint64_t)cd->offset) {\n             zip_error_set(error, ZIP_ER_NOZIP, 0);\n+            free(spans);\n             return -1;\n         }\n \n         if (zip_source_seek(za->src, (zip_int64_t)cd->entry[i].orig->offset, SEEK_SET) < 0) {\n             zip_error_set_from_source(error, za->src);\n+            free(spans);\n             return -1;\n         }\n \n-        if (_zip_dirent_read(&temp, za->src, NULL, true, cd->is_zip64, cd->entry[i].orig->comp_size, true, error) == -1) {\n+        if ((local_metadata_size = _zip_dirent_read(&temp, za->src, NULL, true, cd->is_zip64, cd->entry[i].orig->comp_size, true, error)) == -1) {\n             if (zip_error_code_zip(error) == ZIP_ER_INCONS) {\n                 zip_error_set(error, ZIP_ER_INCONS, ADD_INDEX_TO_DETAIL(zip_error_code_system(error), i));\n             }\n             _zip_dirent_finalize(&temp);\n+            free(spans);\n             return -1;\n         }\n \n         if (_zip_headercomp(cd->entry[i].orig, &temp) != 0) {\n             zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(ZIP_ER_DETAIL_ENTRY_HEADER_MISMATCH, i));\n             _zip_dirent_finalize(&temp);\n+            free(spans);\n+            return -1;\n+        }\n+\n+        /* The local file name and extra fields can differ in size from\n+           their central directory counterparts, and an entry using a\n+           data descriptor has additional data after its compressed\n+           data. _zip_dirent_read returns the size of all of the local\n+           metadata, so the exact end of the entry can be computed. */\n+        tail_length = (zip_uint64_t)local_metadata_size;\n+        if (ZIP_CHECK_ADD_OVERFLOW(cd->entry[i].orig->comp_size, tail_length) || ZIP_CHECK_ADD_OVERFLOW(cd->entry[i].orig->offset + tail_length, cd->entry[i].orig->comp_size)) {\n+            zip_error_set(error, ZIP_ER_NOZIP, 0);\n+            _zip_dirent_finalize(&temp);\n+            free(spans);\n             return -1;\n         }\n+        j = cd->entry[i].orig->offset + cd->entry[i].orig->comp_size + tail_length;\n+\n+        if (j > max) {\n+            max = j;\n+        }\n+\n+        spans[i].start = cd->entry[i].orig->offset;\n+        spans[i].end = j;\n+        spans[i].index = i;\n \n         cd->entry[i].orig->extra_fields.local = temp.extra_fields.local;\n         cd->entry[i].orig->local_extra_fields_read = 1;\n@@ -598,8 +657,59 @@ static zip_int64_t _zip_checkcons(zip_t *za, zip_cdir_t *cd, zip_error_t *error)\n \n         if ((detail = zip_dirent_check_consistency(cd->entry[i].orig)) != 0) {\n             zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(detail, i));\n+            free(spans);\n+            return -1;\n+        }\n+    }\n+\n+    if (cd->nentry > 0) {\n+        /* The entries of an archive written sequentially cover the\n+           archive from the first local header, which starts at the\n+           beginning of the archive, up to the central directory,\n+           which directly follows the last entry: their local headers\n+           and data, including data descriptors, must not overlap,\n+           and there must be no gaps between them. Deviations are a\n+           hallmark of crafted archives like zip bombs, where many\n+           entries share the same compressed data. The exact span of\n+           each entry was computed in the loop above. */\n+        zip_uint64_t k;\n+\n+        qsort(spans, (size_t)cd->nentry, sizeof(*spans), _zip_entry_span_compare);\n+\n+        for (k = 1; k < cd->nentry; k++) {\n+            if (spans[k].start < spans[k - 1].end) {\n+                zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(ZIP_ER_DETAIL_ENTRY_OVERLAPS_ENTRY, spans[k].index));\n+                free(spans);\n+                return -1;\n+            }\n+            if (spans[k].start > spans[k - 1].end) {\n+                zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(ZIP_ER_DETAIL_ENTRY_GAP, spans[k].index));\n+                free(spans);\n+                return -1;\n+            }\n+        }\n+\n+        for (k = 0; k < cd->nentry; k++) {\n+            if (spans[k].end > (zip_uint64_t)cd->offset) {\n+                zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(ZIP_ER_DETAIL_ENTRY_OVERLAPS_CDIR, spans[k].index));\n+                free(spans);\n+                return -1;\n+            }\n+        }\n+\n+        if (spans[0].start != 0) {\n+            zip_error_set(error, ZIP_ER_INCONS, MAKE_DETAIL_WITH_INDEX(ZIP_ER_DETAIL_ENTRY_GAP, spans[0].index));\n+            free(spans);\n             return -1;\n         }\n+\n+        if (spans[cd->nentry - 1].end < (zip_uint64_t)cd->offset) {\n+            zip_error_set(error, ZIP_ER_INCONS, ZIP_ER_DETAIL_CDIR_GAP);\n+            free(spans);\n+            return -1;\n+        }\n+\n+        free(spans);\n     }\n \n     return (max - min) < ZIP_INT64_MAX ? (zip_int64_t)(max - min) : ZIP_INT64_MAX;"
+    },
+    {
+      "sha": "db05bd0ba6152f2e29a4763571ac670981f30a51",
+      "filename": "lib/zipint.h",
+      "status": "modified",
+      "additions": 4,
+      "deletions": 0,
+      "changes": 4,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzipint.h",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/lib%2Fzipint.h",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/lib%2Fzipint.h?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -247,6 +247,10 @@ extern const int _zip_err_details_count;\n #define ZIP_ER_DETAIL_NUL_IN_FILENAME 26                  /* E NUL byte in file name */\n #define ZIP_ER_DETAIL_MISSING_ZIP64_EF 27                 /* E missing Zip64 extra field */\n #define ZIP_ER_DETAIL_INVALID_DISK_NUMBER 28              /* E invalid disk number start */\n+#define ZIP_ER_DETAIL_ENTRY_OVERLAPS_ENTRY 29             /* E local header or data overlaps another entry */\n+#define ZIP_ER_DETAIL_ENTRY_GAP 30                        /* E there is a gap before this entry */\n+#define ZIP_ER_DETAIL_CDIR_GAP 31                         /* G there is a gap between the last entry and the central directory */\n+#define ZIP_ER_DETAIL_ENTRY_OVERLAPS_CDIR 32              /* E local header or data overlaps the central directory */\n \n \n /* directory entry: general purpose bit flags */"
+    },
+    {
+      "sha": "b7b3a5bbd006edb141a14e399ebe11cf777640ed",
+      "filename": "regress/data/descriptor-signature.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-signature.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-signature.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fdescriptor-signature.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "ec69b55fc27363800df4ad04f271ce593e0e4b9f",
+      "filename": "regress/data/descriptor-zip64-nosig.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-zip64-nosig.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-zip64-nosig.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fdescriptor-zip64-nosig.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "ca3be9c8dd5192e0d0961301a65b8828727d0811",
+      "filename": "regress/data/descriptor-zip64.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-zip64.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor-zip64.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fdescriptor-zip64.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "df230aed29db903e668c2805b3ad7196a59f9cb6",
+      "filename": "regress/data/descriptor.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fdescriptor.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fdescriptor.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "40e26645f44ba6272008141095bc3cc4eff2e8ce",
+      "filename": "regress/data/incons-descriptor-overlap.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-descriptor-overlap.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-descriptor-overlap.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-descriptor-overlap.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "6760101da7afcbcf996b00cb2362ac7b4f84d96b",
+      "filename": "regress/data/incons-entry-overlaps-cd.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-entry-overlaps-cd.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-entry-overlaps-cd.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-entry-overlaps-cd.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "90e7de6caa822c809566d0303fffbd872945fd14",
+      "filename": "regress/data/incons-gap-entries.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-gap-entries.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-gap-entries.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-gap-entries.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "783de7a443cdc0c5ea032da79ff2a9613db80e2e",
+      "filename": "regress/data/incons-gap-start.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-gap-start.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-gap-start.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-gap-start.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "ee6ee7794ca8b70be4f335f1b22660045f5cc6b3",
+      "filename": "regress/data/incons-overlap-shared-data.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-overlap-shared-data.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-overlap-shared-data.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-overlap-shared-data.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "f0104faf9224155be37c0b9201b66329339702d9",
+      "filename": "regress/data/incons-overlap.zip",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-overlap.zip",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fdata%2Fincons-overlap.zip",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fdata%2Fincons-overlap.zip?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05"
+    },
+    {
+      "sha": "4a333c9fa46a920b1a4feb73a04b0f9d82bd6f4e",
+      "filename": "regress/open_incons.test",
+      "status": "modified",
+      "additions": 3,
+      "deletions": 3,
+      "changes": 6,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons.test",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons.test",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fopen_incons.test?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -89,12 +89,12 @@ opening 'incons-eocd-magic-bad.zzip' returned error Possibly truncated or corrup\n opening 'incons-file-count-high.zzip' returned error Zip archive inconsistent: central directory count of entries is incorrect\n opening 'incons-file-count-low.zzip' returned error Zip archive inconsistent: central directory count of entries is incorrect\n opening 'incons-file-count-overflow.zzip' returned error Zip archive inconsistent: invalid value in central directory\n-opening 'incons-gap-before-cd.zzip' succeeded, 1 entries\n+opening 'incons-gap-before-cd.zzip' returned error Zip archive inconsistent: there is a gap between the last entry and the central directory\n opening 'incons-gap-before-eocd.zzip' returned error Zip archive inconsistent: central directory overlaps EOCD, or there is space between them\n opening 'incons-gap-before-eocd-after-eocd64loc.zzip' returned error Zip archive inconsistent: central directory overlaps EOCD, or there is space between them\n opening 'incons-gap-before-eocd64.zzip' returned error Zip archive inconsistent: central directory overlaps EOCD, or there is space between them\n opening 'incons-gap-before-eocd64loc.zzip' returned error Zip archive inconsistent: EOCD64 overlaps EOCD, or there is space between them\n-opening 'incons-gap-before-local.zzip' succeeded, 2 entries\n+opening 'incons-gap-before-local.zzip' returned error Zip archive inconsistent: entry 1: there is a gap before this entry\n opening 'incons-local-compression-method.zzip' returned error Zip archive inconsistent: entry 0: local and central headers do not match\n opening 'incons-local-compsize-larger.zzip' returned error Zip archive inconsistent: entry 0: local and central headers do not match\n opening 'incons-local-compsize-smaller.zzip' returned error Zip archive inconsistent: entry 0: local and central headers do not match\n@@ -111,5 +111,5 @@ opening 'incons-streamed.zzip' returned error Zip archive inconsistent: entry 0:\n opening 'incons-streamed-2.zzip' returned error Zip archive inconsistent: entry 0: local header and data descriptor do not match\n end-of-inline-data\n stderr\n-45 errors\n+47 errors\n end-of-inline-data"
+    },
+    {
+      "sha": "ece951867479e5a672a3533466c39f30303489cc",
+      "filename": "regress/open_incons_overlap.test",
+      "status": "added",
+      "additions": 13,
+      "deletions": 0,
+      "changes": 13,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons_overlap.test",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons_overlap.test",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fopen_incons_overlap.test?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -0,0 +1,13 @@\n+# zip_open: files with overlapping entries are inconsistent\n+program tryopen\n+file incons-overlap.zzip incons-overlap.zip\n+file incons-overlap-shared-data.zzip incons-overlap-shared-data.zip\n+arguments -s -c incons-overlap.zzip incons-overlap-shared-data.zzip\n+return 1\n+stdout\n+opening 'incons-overlap.zzip' returned error Zip archive inconsistent: entry 1: local header or data overlaps another entry\n+opening 'incons-overlap-shared-data.zzip' returned error Zip archive inconsistent: entry 0: local header or data overlaps another entry\n+end-of-inline-data\n+stderr\n+2 errors\n+end-of-inline-data"
+    },
+    {
+      "sha": "6c321c36444cbd5a237e9d92a9fcc59247c09aa1",
+      "filename": "regress/open_incons_span.test",
+      "status": "added",
+      "additions": 25,
+      "deletions": 0,
+      "changes": 25,
+      "blob_url": "https://github.com/nih-at/libzip/blob/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons_span.test",
+      "raw_url": "https://github.com/nih-at/libzip/raw/99d33cc7a3b9395478c468fbdc71f783442b1d05/regress%2Fopen_incons_span.test",
+      "contents_url": "https://api.github.com/repos/nih-at/libzip/contents/regress%2Fopen_incons_span.test?ref=99d33cc7a3b9395478c468fbdc71f783442b1d05",
+      "patch": "@@ -0,0 +1,25 @@\n+# zip_open: entries must cover the archive without gaps or overlaps\n+program tryopen\n+file incons-gap-entries.zzip incons-gap-entries.zip\n+file incons-gap-start.zzip incons-gap-start.zip\n+file incons-entry-overlaps-cd.zzip incons-entry-overlaps-cd.zip\n+file incons-descriptor-overlap.zzip incons-descriptor-overlap.zip\n+file descriptor.zzip descriptor.zip\n+file descriptor-signature.zzip descriptor-signature.zip\n+file descriptor-zip64.zzip descriptor-zip64.zip\n+file descriptor-zip64-nosig.zzip descriptor-zip64-nosig.zip\n+arguments -s -c incons-gap-entries.zzip incons-gap-start.zzip incons-entry-overlaps-cd.zzip incons-descriptor-overlap.zzip descriptor.zzip descriptor-signature.zzip descriptor-zip64.zzip descriptor-zip64-nosig.zzip\n+return 1\n+stdout\n+opening 'incons-gap-entries.zzip' returned error Zip archive inconsistent: entry 1: there is a gap before this entry\n+opening 'incons-gap-start.zzip' returned error Zip archive inconsistent: entry 0: there is a gap before this entry\n+opening 'incons-entry-overlaps-cd.zzip' returned error Zip archive inconsistent: entry 0: local header or data overlaps the central directory\n+opening 'incons-descriptor-overlap.zzip' returned error Zip archive inconsistent: entry 1: local header or data overlaps another entry\n+opening 'descriptor.zzip' succeeded, 1 entries\n+opening 'descriptor-signature.zzip' succeeded, 2 entries\n+opening 'descriptor-zip64.zzip' succeeded, 1 entries\n+opening 'descriptor-zip64-nosig.zzip' succeeded, 1 entries\n+end-of-inline-data\n+stderr\n+4 errors\n+end-of-inline-data"
+    }
+  ]
+}
