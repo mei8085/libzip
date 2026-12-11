@@ -42,6 +42,9 @@
 #define MAX_KEY_LENGTH 256
 #define PBKDF2_ITERATIONS 1000
 
+/* number of counter blocks encrypted in one crypto backend call */
+#define CTR_BATCH_BLOCKS 64
+
 struct _zip_winzip_aes {
     _zip_crypto_aes_t *aes;
     _zip_crypto_hmac_t *hmac;
@@ -50,24 +53,70 @@ struct _zip_winzip_aes {
     int pad_offset;
 };
 
-static bool aes_crypt(zip_winzip_aes_t *ctx, zip_uint8_t *data, zip_uint64_t length) {
-    zip_uint64_t i, j;
+static void increment_counter(zip_uint8_t *counter) {
+    zip_uint64_t j;
 
-    for (i = 0; i < length; i++) {
-        if (ctx->pad_offset == AES_BLOCK_SIZE) {
-            for (j = 0; j < 8; j++) {
-                ctx->counter[j]++;
-                if (ctx->counter[j] != 0) {
-                    break;
-                }
-            }
-            if (!_zip_crypto_aes_encrypt_block(ctx->aes, ctx->counter, ctx->pad)) {
-                return false;
-            }
-            ctx->pad_offset = 0;
+    for (j = 0; j < 8; j++) {
+        counter[j]++;
+        if (counter[j] != 0) {
+            break;
         }
-        data[i] ^= ctx->pad[ctx->pad_offset++];
     }
+}
+
+static bool aes_crypt(zip_winzip_aes_t *ctx, zip_uint8_t *data, zip_uint64_t length) {
+    zip_uint8_t counters[CTR_BATCH_BLOCKS * ZIP_CRYPTO_AES_BLOCK_LENGTH];
+    zip_uint8_t pads[CTR_BATCH_BLOCKS * ZIP_CRYPTO_AES_BLOCK_LENGTH];
+    zip_uint64_t i;
+
+    /* use remaining pad */
+    while (length > 0 && ctx->pad_offset < AES_BLOCK_SIZE) {
+        *data++ ^= ctx->pad[ctx->pad_offset++];
+        length--;
+    }
+
+    /* encrypt many counter blocks at once */
+    while (length >= AES_BLOCK_SIZE) {
+        zip_uint64_t blocks = ZIP_MIN((zip_uint64_t)CTR_BATCH_BLOCKS, length / AES_BLOCK_SIZE);
+        zip_uint64_t batch_length = blocks * ZIP_CRYPTO_AES_BLOCK_LENGTH;
+        zip_uint64_t j;
+
+        for (j = 0; j < blocks; j++) {
+            increment_counter(ctx->counter);
+            (void)memcpy_s(counters + j * ZIP_CRYPTO_AES_BLOCK_LENGTH, ZIP_CRYPTO_AES_BLOCK_LENGTH, ctx->counter, ZIP_CRYPTO_AES_BLOCK_LENGTH);
+        }
+
+        if (!_zip_crypto_aes_encrypt_blocks(ctx->aes, counters, pads, batch_length)) {
+            _zip_crypto_clear(pads, sizeof(pads));
+            return false;
+        }
+
+        for (i = 0; i < batch_length; i++) {
+            data[i] ^= pads[i];
+        }
+
+        data += batch_length;
+        length -= batch_length;
+    }
+
+    /* less than one block left: start a new pad */
+    if (length > 0) {
+        zip_uint8_t next[ZIP_CRYPTO_AES_BLOCK_LENGTH];
+
+        increment_counter(ctx->counter);
+        (void)memcpy_s(next, ZIP_CRYPTO_AES_BLOCK_LENGTH, ctx->counter, ZIP_CRYPTO_AES_BLOCK_LENGTH);
+        if (!_zip_crypto_aes_encrypt_block(ctx->aes, next, ctx->pad)) {
+            _zip_crypto_clear(pads, sizeof(pads));
+            return false;
+        }
+        ctx->pad_offset = 0;
+        for (i = 0; i < length; i++) {
+            data[i] ^= ctx->pad[ctx->pad_offset++];
+        }
+    }
+
+    /* the pads contain keystream bytes */
+    _zip_crypto_clear(pads, sizeof(pads));
 
     return true;
 }

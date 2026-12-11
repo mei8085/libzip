@@ -82,6 +82,24 @@ bool _zip_crypto_aes_encrypt_block(_zip_crypto_aes_t *aes, const zip_uint8_t *in
     return true;
 }
 
+
+/* Encrypts consecutive AES blocks in one call; length must be a multiple of ZIP_CRYPTO_AES_BLOCK_LENGTH. */
+bool _zip_crypto_aes_encrypt_blocks(_zip_crypto_aes_t *aes, const zip_uint8_t *in, zip_uint8_t *out, zip_uint64_t length) {
+    switch (aes->key_size) {
+    case 128:
+        nettle_aes128_encrypt(&aes->ctx.ctx_128, (size_t)length, out, in);
+        break;
+    case 192:
+        nettle_aes192_encrypt(&aes->ctx.ctx_192, (size_t)length, out, in);
+        break;
+    case 256:
+        nettle_aes256_encrypt(&aes->ctx.ctx_256, (size_t)length, out, in);
+        break;
+    }
+
+    return true;
+}
+
 void _zip_crypto_aes_free(_zip_crypto_aes_t *aes) {
     if (aes == NULL) {
         return;

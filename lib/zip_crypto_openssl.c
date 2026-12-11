@@ -132,6 +132,16 @@ bool _zip_crypto_aes_encrypt_block(_zip_crypto_aes_t *aes, const zip_uint8_t *in
 }
 
 
+/* Encrypts consecutive AES blocks in one call; length must be a multiple of ZIP_CRYPTO_AES_BLOCK_LENGTH. */
+bool _zip_crypto_aes_encrypt_blocks(_zip_crypto_aes_t *aes, const zip_uint8_t *in, zip_uint8_t *out, zip_uint64_t length) {
+    int len = 0;
+    if (EVP_EncryptUpdate(aes, out, &len, in, (int)length) != 1 || (zip_uint64_t)len != length) {
+        return false;
+    }
+    return true;
+}
+
+
 _zip_crypto_hmac_t *_zip_crypto_hmac_new(const zip_uint8_t *secret, zip_uint64_t secret_length, zip_error_t *error) {
     _zip_crypto_hmac_t *hmac;
 

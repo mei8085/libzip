@@ -56,6 +56,14 @@ bool _zip_crypto_aes_encrypt_block(_zip_crypto_aes_t *aes, const zip_uint8_t *in
 }
 
 
+/* Encrypts consecutive AES blocks in one call; length must be a multiple of ZIP_CRYPTO_AES_BLOCK_LENGTH. */
+bool _zip_crypto_aes_encrypt_blocks(_zip_crypto_aes_t *aes, const zip_uint8_t *in, zip_uint8_t *out, zip_uint64_t length) {
+    size_t len;
+    CCCryptorUpdate(aes, in, (size_t)length, out, (size_t)length, &len);
+    return true;
+}
+
+
 _zip_crypto_aes_t *_zip_crypto_aes_new(const zip_uint8_t *key, zip_uint16_t key_size, zip_error_t *error) {
     _zip_crypto_aes_t *aes;
     CCCryptorStatus ret;
